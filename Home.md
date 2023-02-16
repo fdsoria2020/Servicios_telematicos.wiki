@@ -1,10 +1,10 @@
 # Welcome to the Servicios_telematicos wiki!
-Clase 9 Febrero
+##Clase 9 Febrero
 
 para leer un fichero en lectura escritura open("","r+"), escritura "w"
 
 
-Clase 16 Febrero
+##Clase 16 Febrero
 
 Hablando del codigo servidor-http-simple.py:
 
