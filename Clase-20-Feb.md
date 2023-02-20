@@ -10,3 +10,5 @@
        cont["Id"] += -1
      else:
        cont["Id"] = 5
+
+Si el servidor falla hay que guardar la tabla de cookies en una base de datos. Si hubiese mas de un servidor cada uno tendria una tabla diferente por lo que debe compartir una base de datos
